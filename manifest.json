@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Open Links in New Tabs",
+  "version": "2.0.0",
+  "description": "Open regular links and standard web searches in a new tab.",
+  "background": {
+    "service_worker": "tabs.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["open-tab.js", "search.js", "youtube.js", "web.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
