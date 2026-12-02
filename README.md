@@ -1,5 +1,7 @@
 # Open Links in New Tabs
 
+[简体中文](README.zh-CN.md)
+
 A Chrome extension that opens regular links and supported web searches in a new tab. It switches to the new tab and keeps the original page open.
 
 ## Install in Chrome
