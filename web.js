@@ -35,6 +35,10 @@
     }
 
     const url = webUrl(link.href);
+    // Let ChatGPT handle conversation switches in the current tab.
+    if (location.origin === 'https://chatgpt.com' && url?.origin === location.origin &&
+        /^\/(?:g\/[^/]+\/)?c\/[^/]+\/?$/.test(url.pathname)) return;
+
     if (url?.hash && url.origin === location.origin &&
         url.pathname === location.pathname && url.search === location.search) return;
     pageTabs.open(event, url);
